@@ -1,0 +1,45 @@
+
+> plant-order-management@1.0.0 test
+> node --test
+
+✔ plant, order and rating flow over HTTP (67.8677ms)
+✔ returns the standard error model (6.4465ms)
+✔ adds a plant and shows "Not Found" and "No ratings yet" for missing values (5.371ms)
+✔ rejects a duplicate name regardless of case and spacing (3.24ms)
+✔ rejects invalid plant fields (3.1034ms)
+✔ searches by name or category, case-insensitively, with paging (5.0119ms)
+✔ a successful order reduces stock, numbers sequentially and writes a receipt (7.8211ms)
+✔ an invalid order changes no stock and writes no receipt (4.8579ms)
+✔ a failed database write leaves no receipt and no stock change (4.0872ms)
+✔ a failed receipt write leaves no order and no stock change (4.4326ms)
+✔ averages ratings from 1 to 5 and rejects others (6.5042ms)
+▶ EPMCDMETST-82106 scenarios
+  ✔ S1 add a plant successfully (5.3126ms)
+  ✔ S2 reject invalid plant: empty name (1.3331ms)
+  ✔ S2 reject invalid plant: empty category (0.8937ms)
+  ✔ S2 reject invalid plant: negative price (0.8846ms)
+  ✔ S2 reject invalid plant: negative stock (0.7896ms)
+  ✔ S2 reject invalid plant: price as text (0.6386ms)
+  ✔ S2 reject an empty payload (0.6044ms)
+  ✔ S3 prevent duplicate names regardless of case (3.3363ms)
+  ✔ S4 missing description shows "Not Found" (3.2478ms)
+  ✔ S5 search by partial name ignoring case (6.5012ms)
+  ✔ S6 search by partial category ignoring case (4.1955ms)
+  ✔ S7 a successful order reduces stock (4.5221ms)
+  ✔ S8 insufficient stock changes nothing (2.8628ms)
+  ✔ S9 invalid order quantity (missing) changes nothing (3.7589ms)
+  ✔ S9 invalid order quantity (zero) changes nothing (2.9377ms)
+  ✔ S9 invalid order quantity (negative) changes nothing (2.1334ms)
+  ✔ S9 invalid order quantity (text) changes nothing (2.268ms)
+  ✔ S10 unknown plant creates no receipt (0.8299ms)
+  ✔ S11 a successful order writes a receipt with its details (5.8517ms)
+  ✔ S12 "No ratings yet", then the average (6.0003ms)
+✔ EPMCDMETST-82106 scenarios (61.0004ms)
+ℹ tests 31
+ℹ suites 1
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 226.8419
