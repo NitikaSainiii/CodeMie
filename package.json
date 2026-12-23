@@ -1,0 +1,14 @@
+{
+  "name": "plant-order-management",
+  "version": "1.0.0",
+  "description": "Plant and customer order management with inventory tracking and receipts",
+  "private": true,
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
