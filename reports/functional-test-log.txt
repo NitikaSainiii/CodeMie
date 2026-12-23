@@ -1,0 +1,17 @@
+
+Running 12 tests using 1 worker
+
+  ✓   1 e2e\plant-shop.spec.js:51:1 › S1 add a plant successfully (42ms)
+  ✓   2 e2e\plant-shop.spec.js:57:1 › S2 reject invalid plant payloads (42ms)
+  ✓   3 e2e\plant-shop.spec.js:73:1 › S3 prevent duplicate names regardless of case (18ms)
+  ✓   4 e2e\plant-shop.spec.js:81:1 › S4 missing description shows "Not Found" (11ms)
+  ✓   5 e2e\plant-shop.spec.js:88:1 › S5 search by partial name ignoring case (18ms)
+  ✓   6 e2e\plant-shop.spec.js:93:1 › S6 search by partial category ignoring case (19ms)
+  ✓   7 e2e\plant-shop.spec.js:100:1 › S7 a successful order reduces stock (19ms)
+  ✓   8 e2e\plant-shop.spec.js:108:1 › S8 insufficient stock changes nothing (18ms)
+  ✓   9 e2e\plant-shop.spec.js:116:1 › S9 invalid orders change nothing (17ms)
+  ✓  10 e2e\plant-shop.spec.js:125:1 › S10 unknown plant creates no receipt (7ms)
+  ✓  11 e2e\plant-shop.spec.js:131:1 › S11 a successful order writes a receipt with its details (15ms)
+  ✓  12 e2e\plant-shop.spec.js:143:1 › S12 "No ratings yet", then the average (17ms)
+
+  12 passed (855ms)
