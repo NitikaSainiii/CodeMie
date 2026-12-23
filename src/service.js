@@ -81,13 +81,12 @@ function createService(store, now = () => new Date().toISOString()) {
         receipt: { path: `data/receipts/${orderId}.md` },
         createdAt: now(),
       };
+      // Receipt first: if either write fails, stock stays unchanged.
+      store.writeReceipt(orderId, renderReceipt(order, plant));
       plant.stockQuantity -= quantity;
       plant.updatedAt = order.createdAt;
       db.orders.push(order);
       db.nextOrderNumber += 1;
-
-      // Receipt first: if either write fails, stock stays unchanged.
-      store.writeReceipt(orderId, renderReceipt(order, plant));
       try {
         store.write(db);
       } catch (error) {

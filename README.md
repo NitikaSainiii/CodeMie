@@ -4,7 +4,7 @@ Plant and customer order management with inventory tracking and Markdown receipt
 
 ## Run
 
-Requires Node.js 20 or later. There are no dependencies to install.
+Requires Node.js 24 or later. There are no dependencies to install.
 
 ```bash
 npm start   # http://127.0.0.1:3000

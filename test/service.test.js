@@ -95,6 +95,19 @@ test('a failed database write leaves no receipt and no stock change', () => {
   assert.equal(service.getPlant(plantId).stockQuantity, 5);
 });
 
+test('a failed receipt write leaves no order and no stock change', () => {
+  const { plantId } = service.addPlant(fern);
+  const broken = createService({
+    ...store,
+    writeReceipt() {
+      throw new Error('permission denied');
+    },
+  });
+  assert.throws(() => broken.createOrder({ plantId, quantity: 1 }), /permission denied/);
+  assert.equal(service.getPlant(plantId).stockQuantity, 5);
+  assert.throws(() => service.getOrder('ORD-0001'), code('NOT_FOUND'));
+});
+
 test('averages ratings from 1 to 5 and rejects others', () => {
   const { plantId } = service.addPlant(fern);
   for (const rating of [5, 4, 4]) service.addRating(plantId, { rating });
