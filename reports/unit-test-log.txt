@@ -1,0 +1,28 @@
+EPMCDMETST-83410 unit tests, 2026-12-24 10:52 +0530, node v24.21.0
+
+> plant-order-confirmation@1.0.0 test
+> node --test
+
+✔ AC-01: a successful order reduces stock and stores a receipt (102.1565ms)
+✔ AC-02: quantity above stock is rejected with no side effects (19.2919ms)
+✔ invalid requests are rejected with no side effects (39.5931ms)
+✔ a failed writeReceipt leaves no receipt and no stock change (13.3039ms)
+✔ a failed save leaves no receipt and no stock change (14.4682ms)
+✔ parseOrder accepts the quantity boundaries (2.3976ms)
+✔ parseOrder rejects bad quantities (0.7442ms)
+✔ parseOrder rejects bad plant ids (0.2732ms)
+✔ parseOrder rejects bad shapes (0.2274ms)
+✔ parseOrder reports a duplicate plantId line (0.2048ms)
+✔ renderReceipt lists the order and keeps each field on one line (0.4256ms)
+✔ service numbers orders sequentially and reduces stock per line (13.2645ms)
+✔ service rejects the whole order when one line is short (4.0317ms)
+✔ service rejects an unknown plant (4.0171ms)
+✔ store keeps stock across restarts and does not reseed (7.1302ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 384.5536
