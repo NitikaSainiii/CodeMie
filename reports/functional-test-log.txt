@@ -1,0 +1,16 @@
+EPMCDMETST-83410 Playwright functional tests, 2026-12-24 10:53 +0530, node v24.21.0, playwright Version 1.66.1
+
+Running 9 tests using 1 worker
+
+  ✓  1 e2e\orders.spec.js:43:1 › SC-1 successful order reduces stock and stores a receipt (247ms)
+  ✓  2 e2e\orders.spec.js:56:1 › SC-2 order exceeding stock changes nothing (192ms)
+  ✓  3 e2e\orders.spec.js:61:1 › SC-3 minimum quantity of 1 is accepted (229ms)
+  ✓  4 e2e\orders.spec.js:68:1 › SC-4 quantity of 100000 is rejected by stock (224ms)
+  ✓  5 e2e\orders.spec.js:72:1 › SC-5 decimal quantity is rejected (232ms)
+  ✓  6 e2e\orders.spec.js:76:1 › SC-6 quantity of 0 is rejected (218ms)
+  ✓  7 e2e\orders.spec.js:80:1 › SC-7 duplicate plantId lines are rejected atomically (221ms)
+  ✓  8 e2e\orders.spec.js:85:1 › SC-8 unknown plantId changes nothing (219ms)
+  ✓  9 e2e\orders.spec.js:90:1 › SC-9 an empty order is rejected (212ms)
+
+  9 passed (2.9s)
+exit code 0
